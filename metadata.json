@@ -1,0 +1,6 @@
+{
+  "name": "Prism Network",
+  "description": "A premium Minecraft server website for Prism Network featuring a blue crystal theme, live player counts, and gaming community resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
